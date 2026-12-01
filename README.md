@@ -2,9 +2,9 @@ ML-Integrated Two-Echelon Supply Chain Network Design and Optimization
 
 1. Project Overview
 
-This project integrates Machine Learning (ML) and Mathematical Optimization to support supply chain network design decisions.
+ This project integrates Machine Learning (ML) and Mathematical Optimization to support supply chain network design decisions.
 
-A Random Forest Regression model forecasts customer demand, and the predicted demand is used as an input to a Mixed-Integer Linear Programming (MILP) model developed using Pyomo.
+ A Random Forest Regression model forecasts customer demand, and the predicted demand is used as an input to a Mixed-Integer   Linear Programming (MILP) model developed using Pyomo.
 
 2. Project Objectives
 
