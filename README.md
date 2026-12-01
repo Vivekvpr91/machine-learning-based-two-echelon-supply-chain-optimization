@@ -79,3 +79,13 @@ Integration of real-world supply chain datasets
 9. Author
 
 Academic project on ML-integrated supply chain network design and optimization
+
+## Optimized Two-Echelon Distribution Network
+
+![Optimized Two-Echelon Distribution Network](images/optimized_two_echelon_network.png)
+
+## Optimization Results
+
+The numerical results of the optimization model are available here:
+
+[Download Optimization Results](results/Two_Echelon_ML_MILP_Results.xlsx)
