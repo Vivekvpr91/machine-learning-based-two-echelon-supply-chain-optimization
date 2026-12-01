@@ -1,4 +1,3 @@
-[![Open In Colab](https://colab.research.google.com/drive/1REasXWT4s6coTwRKQHd7n__rZP8rVZsr?usp=sharing)
 ML-Integrated Two-Echelon Supply Chain Network Design and Optimization
 
 1. Project Overview
